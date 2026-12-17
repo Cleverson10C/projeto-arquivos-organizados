@@ -17,7 +17,12 @@ Python usa `schedule` para as verificações e `shutil` para mover os arquivos. 
 
 ## 🗂️ Estrutura do projeto
 
-- `app.py`: Arquivo principal da aplicação.
+```text
+projeto-arquivos-organizados/
+├── app.py            # Classifica e move os arquivos da pasta por extensão
+├── requirements.txt  # Dependências do script
+└── README.md         # Documentação do projeto
+```
 
 ## ✨ Funcionalidades
 
