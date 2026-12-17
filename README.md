@@ -4,7 +4,16 @@
 
 ## 📋 Sobre o projeto
 
-Este projeto tem como objetivo gerenciar e organizar arquivos de forma simples e eficiente utilizando Python.
+O **Organizador de Arquivos** é um script para manter uma pasta de uso frequente, como Downloads, organizada sem classificar cada arquivo manualmente.
+
+### Como funciona na prática
+
+1. Configure o caminho da pasta de origem em `app.py`.
+2. Ao iniciar, o script agenda verificações a cada dez segundos enquanto estiver aberto. Em cada rodada, cria as subpastas necessárias e move os arquivos pela extensão, como imagens, documentos, planilhas e compactados.
+
+### Como o projeto é construído
+
+Python usa `schedule` para as verificações e `shutil` para mover os arquivos. A rotina analisa os arquivos diretamente na pasta de origem e mantém as subpastas existentes.
 
 ## 🗂️ Estrutura do projeto
 
